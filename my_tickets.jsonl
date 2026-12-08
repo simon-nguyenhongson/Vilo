@@ -35,3 +35,5 @@
 {"ticket_id": "T035", "game": "535", "draw_id": "01055", "draw_date": "2026-12-08", "session": "13:00", "main": [14, 19, 24, 28, 34], "special": 11, "cost": 10000, "note": "Roll Mean trưa - Neo 2 trụ 28,34 (#4.604.507)"}
 {"ticket_id": "T036", "game": "655", "draw_id": "01434", "draw_date": "2026-12-08", "session": "18:00", "main": [10, 14, 23, 25, 31, 48], "special": null, "cost": 10000, "note": "Roll 6/55 5M - Neo 2 trụ 25,31 (#5.000.001)"}
 {"ticket_id": "T037", "game": "655", "draw_id": "01434", "draw_date": "2026-12-08", "session": "18:00", "main": [7, 22, 25, 31, 53, 54], "special": null, "cost": 10000, "note": "Roll 6/55 8M - Neo 2 trụ 25,31 (#8.000.220)"}
+{"ticket_id": "T038", "game": "535", "draw_id": "01056", "draw_date": "2026-12-08", "session": "21:00", "main": [18, 21, 25, 28, 31], "special": 12, "cost": 10000, "note": "Roll Median tối - Neo 2 trụ 25,31 (#2.290.045)"}
+{"ticket_id": "T039", "game": "535", "draw_id": "01056", "draw_date": "2026-12-08", "session": "21:00", "main": [12, 13, 17, 25, 31], "special": 3, "cost": 10000, "note": "Roll Mean tối - Neo 2 trụ 25,31 (#3.676.624)"}
