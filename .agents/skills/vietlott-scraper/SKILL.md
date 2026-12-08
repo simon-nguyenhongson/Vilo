@@ -152,10 +152,11 @@ python "d:\0.Work\Claude Cowork\vietlott\update_and_build.py"
 
 ---
 
-## Quy trình hoàn chỉnh khi người dùng yêu cầu "cập nhật mới nhất"
+## Quy trình hoàn chỉnh khi người dùng yêu cầu "cập nhật mới nhất" / "Update backtest"
 
-1. Chạy `python "d:\0.Work\Claude Cowork\vietlott\update_and_build.py"` để kéo tất cả kỳ đã có trên GitHub.
-2. Chạy `detect_missing_intraday_draws()` để kiểm tra xem theo giờ hiện tại có kỳ trưa (`13:00`) hoặc kỳ tối (`18:00`/`21:00`) nào **trong ngày** vừa quay xong mà chưa có trong file không.
-3. Nếu có kỳ thiếu trong ngày, dùng `search_web` tra đúng mã kỳ + ngày, validate theo `validate_*`, ghi bổ sung vào file `.jsonl` tương ứng và chạy lại `update_and_build.py`.
-4. Chạy `python "d:\0.Work\Claude Cowork\vietlott\backtest_tickets.py"` để cập nhật `backtest_report.md`, sau đó **commit & push toàn bộ thay đổi lên `https://github.com/simon-nguyenhongson/Vilo` (`git push origin main`)**.
-5. Báo lại cho người dùng mã kỳ, ngày giờ, bộ số mới nhất, kết quả đối soát vé và trạng thái push Git.
+1. **Đồng bộ chiều kéo về (Pull từ `origin/main`):** Chạy `git fetch origin`; nếu `origin/main` có commit mới từ GitHub Cloud, chạy `git pull --rebase --autostash origin main` trước để lấy đầy đủ vé đã mua và kết quả kỳ quay mới nhất.
+2. Chạy `python "d:\0.Work\Claude Cowork\vietlott\update_and_build.py"` để kéo tất cả kỳ đã có trên kho nguồn và đồng bộ HTML.
+3. Chạy `detect_missing_intraday_draws()` để kiểm tra xem theo giờ hiện tại có kỳ trưa (`13:00`) hoặc kỳ tối (`18:00`/`21:00`) nào **trong ngày** vừa quay xong mà chưa có trong file không.
+4. Nếu có kỳ thiếu trong ngày, dùng `search_web` tra đúng mã kỳ + ngày, validate theo `validate_*`, ghi bổ sung vào file `.jsonl` tương ứng và chạy lại `update_and_build.py`.
+5. Chạy `python "d:\0.Work\Claude Cowork\vietlott\backtest_tickets.py"` để cập nhật `backtest_report.md`, sau đó **commit & push chiều đẩy lên `https://github.com/simon-nguyenhongson/Vilo` (`git push origin main`) rồi chạy lại `git fetch origin` để xác nhận đồng bộ**.
+6. Báo lại cho người dùng trạng thái kéo/đẩy Git, mã kỳ, ngày giờ, bộ số mới nhất và kết quả đối soát vé.
