@@ -157,4 +157,5 @@ python "d:\0.Work\Claude Cowork\vietlott\update_and_build.py"
 1. Chạy `python "d:\0.Work\Claude Cowork\vietlott\update_and_build.py"` để kéo tất cả kỳ đã có trên GitHub.
 2. Chạy `detect_missing_intraday_draws()` để kiểm tra xem theo giờ hiện tại có kỳ trưa (`13:00`) hoặc kỳ tối (`18:00`/`21:00`) nào **trong ngày** vừa quay xong mà chưa có trong file không.
 3. Nếu có kỳ thiếu trong ngày, dùng `search_web` tra đúng mã kỳ + ngày, validate theo `validate_*`, ghi bổ sung vào file `.jsonl` tương ứng và chạy lại `update_and_build.py`.
-4. Báo lại cho người dùng mã kỳ, ngày giờ và bộ số mới nhất của từng đài.
+4. Chạy `python "d:\0.Work\Claude Cowork\vietlott\backtest_tickets.py"` để cập nhật `backtest_report.md`, sau đó **commit & push toàn bộ thay đổi lên `https://github.com/simon-nguyenhongson/Vilo` (`git push origin main`)**.
+5. Báo lại cho người dùng mã kỳ, ngày giờ, bộ số mới nhất, kết quả đối soát vé và trạng thái push Git.
